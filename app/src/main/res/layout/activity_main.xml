@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="@dimen/padding_medium"
+    android:background="@color/background"
+    tools:context=".MainActivity">
+
+    <!-- Titre de l'application -->
+    <TextView
+        android:id="@+id/tvTitre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/titre_quiz"
+        android:textSize="@dimen/text_size_title"
+        android:textColor="@color/primary"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/margin_large" />
+
+    <!-- Container pour les deux nombres -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/margin_large">
+
+        <!-- Nombre 1 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="@dimen/padding_medium"
+            android:background="@color/nombre_background"
+            android:layout_marginEnd="@dimen/margin_medium">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_nombre1"
+                android:textSize="@dimen/text_size_small"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tvNombre1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nombre_default"
+                android:textSize="@dimen/text_size_large"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:minWidth="@dimen/nombre_min_width"
+                android:gravity="center" />
+        </LinearLayout>
+
+        <!-- Nombre 2 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="@dimen/padding_medium"
+            android:background="@color/nombre_background">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_nombre2"
+                android:textSize="@dimen/text_size_small"
+                android:textColor="@color/text_secondary" />
+
+            <TextView
+                android:id="@+id/tvNombre2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nombre_default"
+                android:textSize="@dimen/text_size_large"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold"
+                android:minWidth="@dimen/nombre_min_width"
+                android:gravity="center" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Boutons d'opération -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Choisissez une opération :"
+        android:textSize="@dimen/text_size_normal"
+        android:textColor="@color/text_secondary"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/margin_small" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="@dimen/margin_large">
+
+        <!-- Bouton Addition -->
+        <Button
+            android:id="@+id/btnAddition"
+            android:layout_width="@dimen/button_operation_size"
+            android:layout_height="@dimen/button_operation_size"
+            android:text="@string/btn_addition"
+            android:textSize="@dimen/text_size_medium"
+            android:backgroundTint="@color/btn_addition"
+            android:layout_marginEnd="@dimen/margin_small" />
+
+        <!-- Bouton Soustraction -->
+        <Button
+            android:id="@+id/btnSoustraction"
+            android:layout_width="@dimen/button_operation_size"
+            android:layout_height="@dimen/button_operation_size"
+            android:text="@string/btn_soustraction"
+            android:textSize="@dimen/text_size_medium"
+            android:backgroundTint="@color/btn_soustraction"
+            android:layout_marginEnd="@dimen/margin_small" />
+
+        <!-- Bouton Multiplication -->
+        <Button
+            android:id="@+id/btnMultiplication"
+            android:layout_width="@dimen/button_operation_size"
+            android:layout_height="@dimen/button_operation_size"
+            android:text="@string/btn_multiplication"
+            android:textSize="@dimen/text_size_medium"
+            android:backgroundTint="@color/btn_multiplication" />
+    </LinearLayout>
+
+    <!-- Zone de résultat -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="@dimen/padding_large"
+        android:background="@color/white"
+        android:layout_marginBottom="@dimen/margin_large">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_resultat"
+            android:textSize="@dimen/text_size_normal"
+            android:textColor="@color/text_secondary" />
+
+        <TextView
+            android:id="@+id/tvResultat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/resultat_default"
+            android:textSize="@dimen/text_size_large"
+            android:textColor="@color/text_result"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Bouton Générer -->
+    <Button
+        android:id="@+id/btnGenerer"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:text="@string/btn_generer"
+        android:textSize="@dimen/text_size_normal"
+        android:backgroundTint="@color/btn_generer" />
+
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MathQuiz</string>
+
+    <!-- Titres et labels -->
+    <string name="titre_quiz">Quiz Mathématique</string>
+    <string name="label_nombre1">Nombre 1</string>
+    <string name="label_nombre2">Nombre 2</string>
+    <string name="label_resultat">Résultat :</string>
+
+    <!-- Boutons d'opération -->
+    <string name="btn_addition">+</string>
+    <string name="btn_soustraction">–</string>
+    <string name="btn_multiplication">×</string>
+
+    <!-- Bouton génération -->
+    <string name="btn_generer">Générer</string>
+
+    <!-- Messages -->
+    <string name="resultat_default">?</string>
+    <string name="nombre_default">000</string>
+    <string name="message_bienvenue">Cliquez sur Générer pour commencer</string>
+</resources>

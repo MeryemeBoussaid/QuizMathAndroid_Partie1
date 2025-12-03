@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tailles de texte -->
+    <dimen name="text_size_title">28sp</dimen>
+    <dimen name="text_size_large">48sp</dimen>
+    <dimen name="text_size_medium">24sp</dimen>
+    <dimen name="text_size_normal">16sp</dimen>
+    <dimen name="text_size_small">14sp</dimen>
+
+    <!-- Marges et espacements -->
+    <dimen name="margin_xlarge">32dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+
+    <!-- Padding -->
+    <dimen name="padding_large">20dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+
+    <!-- Dimensions des boutons -->
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_operation_size">72dp</dimen>
+
+    <!-- Dimensions des cartes -->
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_corner_radius">8dp</dimen>
+
+    <!-- Largeur minimale -->
+    <dimen name="nombre_min_width">120dp</dimen>
+</resources>
